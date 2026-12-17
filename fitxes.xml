@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="fitxes.xsl"?>
+<!DOCTYPE mascotes SYSTEM "Fitxaanimaldtd.dtd">
+
+<mascotes>
+
+    <mascota id="M001" sexe="mascle" tipuscabell="curt">
+        <xip>123456789001</xip>
+        <nom>Max</nom>
+        <datanaixement>2021-05-10</datanaixement>
+        <pedigree>true</pedigree>
+        <especie>gos</especie>
+        <raca>Labrador</raca>
+        <edat>5</edat>
+        <pes>28.5</pes>
+        <color>negre</color>
+        <foto>max1.jpg</foto>
+
+        <propietari>
+            <nom>Joan</nom>
+            <cognom>Garcia</cognom>
+            <adreca>
+                <carrer>Carrer Major, 15</carrer>
+                <codipostal>08001</codipostal>
+                <ciutat>Barcelona</ciutat>
+            </adreca>
+            <email>joan@gmail.com</email>
+            <telefons>
+                <telefon>600123456</telefon>
+                <telefon>931234567</telefon>
+            </telefons>
+        </propietari>
+
+        <vacunes>
+            <vacuna>
+                <nom>rabia</nom>
+                <dataadministracio>2025-06-15</dataadministracio>
+                <dataproperaadministracio>2026-06-15</dataproperaadministracio>
+            </vacuna>
+            <vacuna>
+                <nom>polivalent</nom>
+                <dataadministracio>2025-06-15</dataadministracio>
+                <dataproperaadministracio>2026-06-15</dataproperaadministracio>
+            </vacuna>
+        </vacunes>
+
+        <visites>
+            <visita id="V001">
+                <data>2026-02-10</data>
+                <motiuconsulta>Revisio general</motiuconsulta>
+                <diagnostic>Estat de salut correcte</diagnostic>
+                <tractament>Cap tractament necessari</tractament>
+                <alta>true</alta>
+            </visita>
+        </visites>
+    </mascota>
+
+    <mascota id="M002" sexe="femella" tipuscabell="llarg">
+        <xip>123456789002</xip>
+        <nom>Luna</nom>
+        <datanaixement>2023-03-20</datanaixement>
+        <pedigree>true</pedigree>
+        <especie>gat</especie>
+        <raca>Persa</raca>
+        <edat>3</edat>
+        <pes>4.2</pes>
+        <color>blanc</color>
+        <foto>luna.jpg</foto>
+
+        <propietari>
+            <nom>Maria</nom>
+            <cognom>Lopez</cognom>
+            <adreca>
+                <carrer>Avinguda Catalunya, 22</carrer>
+                <codipostal>08940</codipostal>
+                <ciutat>Cornella de Llobregat</ciutat>
+            </adreca>
+            <email>maria@gmail.com</email>
+            <telefons>
+                <telefon>611223344</telefon>
+            </telefons>
+        </propietari>
+
+        <vacunes>
+            <vacuna>
+                <nom>trivalent felina</nom>
+                <dataadministracio>2025-08-20</dataadministracio>
+                <dataproperaadministracio>2026-08-20</dataproperaadministracio>
+            </vacuna>
+        </vacunes>
+
+        <visites>
+            <visita id="V002">
+                <data>2026-03-12</data>
+                <motiuconsulta>Perdua de gana</motiuconsulta>
+                <diagnostic>Alteracio digestiva lleu</diagnostic>
+                <tractament>Dieta especial i seguiment</tractament>
+                <alta>false</alta>
+            </visita>
+        </visites>
+    </mascota>
+
+    <mascota id="M003" sexe="mascle" tipuscabell="curt">
+        <xip>123456789003</xip>
+        <nom>Rocky</nom>
+        <datanaixement>2024-01-10</datanaixement>
+        <pedigree>false</pedigree>
+        <especie>gos</especie>
+        <raca>Bulldog frances</raca>
+        <edat>2</edat>
+        <pes>12.0</pes>
+        <foto>rocky.jpg</foto>
+
+        <propietari>
+            <nom>Pere</nom>
+            <cognom>Martinez</cognom>
+            <adreca>
+                <carrer>Carrer Nou, 8</carrer>
+                <codipostal>08830</codipostal>
+                <ciutat>Sant Boi de Llobregat</ciutat>
+            </adreca>
+            <email>pere@gmail.com</email>
+            <telefons>
+                <telefon>622334455</telefon>
+                <telefon>933445566</telefon>
+            </telefons>
+        </propietari>
+
+        <vacunes>
+            <vacuna>
+                <nom>rabia</nom>
+                <dataadministracio>2026-01-10</dataadministracio>
+                <dataproperaadministracio>2027-01-10</dataproperaadministracio>
+            </vacuna>
+        </vacunes>
+
+        <visites>
+            <visita id="V003">
+                <data>2026-04-05</data>
+                <motiuconsulta>Coixesa en una pota</motiuconsulta>
+                <diagnostic>Possible lesio muscular</diagnostic>
+                <tractament>Repos i medicacio veterinaria</tractament>
+                <alta>false</alta>
+            </visita>
+        </visites>
+    </mascota>
+
+    <mascota id="M004" sexe="femella" tipuscabell="mitja">
+        <xip>123456789004</xip>
+        <nom>Nala</nom>
+        <datanaixement>2019-03-05</datanaixement>
+        <pedigree>false</pedigree>
+        <especie>gat</especie>
+        <raca>Europeu</raca>
+        <edat>7</edat>
+        <pes>4.8</pes>
+        <color>gris</color>
+        <foto>nala.jpg</foto>
+
+        <propietari>
+            <nom>Anna</nom>
+            <cognom>Fernandez</cognom>
+            <adreca>
+                <carrer>Carrer de la Pau, 30</carrer>
+                <codipostal>08950</codipostal>
+                <ciutat>Esplugues de Llobregat</ciutat>
+            </adreca>
+            <email>anna@gmail.com</email>
+            <telefons>
+                <telefon>633445566</telefon>
+            </telefons>
+        </propietari>
+
+        <vacunes>
+            <vacuna>
+                <nom>trivalent felina</nom>
+                <dataadministracio>2026-03-05</dataadministracio>
+                <dataproperaadministracio>2027-03-05</dataproperaadministracio>
+            </vacuna>
+        </vacunes>
+
+        <visites>
+            <visita id="V004">
+                <data>2026-05-18</data>
+                <motiuconsulta>Revisio dental</motiuconsulta>
+                <diagnostic>Acumulacio de placa dental</diagnostic>
+                <tractament>Neteja dental</tractament>
+                <alta>true</alta>
+            </visita>
+        </visites>
+    </mascota>
+
+</mascotes>

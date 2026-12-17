@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Refugi Amic - Contacte</title>
+    <link rel="icon" type="image/png" href="img/logo1.png">
+    <link rel="stylesheet" href="CSS/normalize.css">
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="contenedor barra">
+            <a href="index.html">
+                <img src="img/logo.png" alt="Logo Refugi Amic" class="logo-header">
+            </a>
+            <nav class="navegacion">
+                <a href="index.html">Inici</a>
+                <a href="adopta.html">Adopta</a>
+                <a href="histories.html">Històries de vida</a>
+                <a href="fitxes.xml">Fitxes veterinàries</a>
+                <a href="contacte.html" class="activo">Contacte</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <div style="margin-top: 30px;">
+            <h2>Contacta amb nosaltres</h2>
+            <p>Tens dubtes sobre el procés d'adopció o vols venir a conèixer el refugi? Escriu-nos.</p>
+            <hr class="linea-separadora">
+        </div>
+
+        <section class="fila-dos-columnas" style="align-items: flex-start;">
+            <!-- Formulario izquierda -->
+            <div class="columna-texto caja-blanca">
+                <h3>Envia'ns un missatge</h3>
+                <form action="#" method="POST">
+                    <div class="campo">
+                        <label for="nom">Nom complet</label>
+                        <input type="text" id="nom" name="nom" placeholder="El teu nom" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">Correu electrònic</label>
+                        <input type="email" id="email" name="email" placeholder="correu@exemple.com" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="missatge">Missatge</label>
+                        <textarea id="missatge" name="missatge" rows="5" placeholder="Explica'ns en què et podem ajudar..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="boton boton-naranja boton-ancho">Enviar missatge</button>
+                </form>
+            </div>
+
+      
+            <div class="columna-texto">
+                <div class="caja-blanca" style="margin-bottom: 20px;">
+                    <h3>Informació de contacte</h3>
+                    <p><strong>Adreça:</strong> Camí del Bosc, 45, 08001 Barcelona</p>
+                    <p><strong>Telèfon:</strong> 93 123 45 67</p>
+                    <p><strong>Correu:</strong> hola@refugiamic.cat</p>
+                    <p><strong>Horari de visites:</strong> Dilluns a Dissabte de 10:00h a 18:00h</p>
+                </div>
+
+                <div class="caja-blanca" style="padding: 10px;">
+                    <img src="img/mapa.png" alt="Mapa ubicació Refugi Amic" style="border-radius: 10px;">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="contenedor footer-contenido">
+            <div class="footer-info">
+                <img src="img/logo.png" alt="Logo Refugi Amic" class="logo-header">
+                <p>© 2026 Refugi Amic. Tots els drets reservats.</p>
+            </div>
+            <nav class="navegacion">
+                <a href="index.html">Inici</a>
+                <a href="adopta.html">Adopta</a>
+                <a href="histories.html">Històries de vida</a>
+                <a href="fitxes.xml">Fitxes veterinàries</a>
+                <a href="contacte.html">Contacte</a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,256 @@
+/* Estilos generales */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #1e293b;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Barra superior (Header) */
+.site-header {
+    background-color: #132238;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.barra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-header {
+    width: 140px;
+}
+
+.navegacion a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.navegacion a:hover,
+.navegacion a.activo {
+    color: #f59e0b;
+    font-weight: bold;
+}
+
+/* Botones */
+.boton {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+}
+
+.boton-naranja {
+    background-color: #f59e0b;
+    color: #ffffff;
+}
+
+.boton-azul {
+    background-color: #132238;
+    color: #ffffff;
+}
+
+.boton-borde {
+    background-color: transparent;
+    border: 1px solid #cbd5e1;
+    color: #132238;
+    margin-left: 10px;
+}
+
+.boton-ancho {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 15px;
+}
+
+/* Títulos */
+h1 {
+    font-size: 36px;
+    color: #132238;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 26px;
+    color: #132238;
+    margin-bottom: 10px;
+}
+
+.etiqueta {
+    display: inline-block;
+    background-color: #fef3c7;
+    color: #d97706;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.linea-separadora {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+/* Bloques de 2 columnas (Usados en Inici, Històries, Fitxes, Contacte) */
+.fila-dos-columnas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.columna-texto {
+    width: 48%;
+}
+
+.columna-imagen {
+    width: 48%;
+}
+
+.columna-imagen img {
+    border-radius: 15px;
+}
+
+/* Tarjetas de 3 columnas (Adopta y Fitxes) */
+.grid-tres-columnas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.tarjeta {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    width: 31%;
+    margin-bottom: 25px;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.subtitulo-tarjeta {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.etiqueta-estado {
+    float: right;
+    background-color: #dcfce7;
+    color: #16a34a;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Servicios (4 columnas en Fitxes) */
+.grid-cuatro-columnas {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.tarjeta-servicio {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    width: 23%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Formularios (Contacte) */
+.caja-blanca {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.campo {
+    margin-bottom: 15px;
+}
+
+.campo label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #132238;
+    color: #ffffff;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-top: 50px;
+    font-size: 13px;
+}
+
+.footer-contenido {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-info p {
+    color: #94a3b8;
+    margin-top: 5px;
+}

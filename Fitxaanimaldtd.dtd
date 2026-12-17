@@ -1,0 +1,47 @@
+<!ELEMENT mascotes (mascota+)>
+
+<!ELEMENT mascota (xip, nom, datanaixement, pedigree, especie, raca, edat, pes, color?, foto?, propietari, vacunes, visites)>
+<!ATTLIST mascota
+    id ID #REQUIRED
+    sexe CDATA #REQUIRED
+    tipuscabell CDATA #REQUIRED
+>
+
+<!ELEMENT xip (#PCDATA)>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT datanaixement (#PCDATA)>
+<!ELEMENT pedigree (#PCDATA)>
+<!ELEMENT especie (#PCDATA)>
+<!ELEMENT raca (#PCDATA)>
+<!ELEMENT edat (#PCDATA)>
+<!ELEMENT pes (#PCDATA)>
+<!ELEMENT color (#PCDATA)>
+<!ELEMENT foto (#PCDATA)>
+
+<!ELEMENT propietari (nom, cognom, adreca, email, telefons)>
+<!ELEMENT cognom (#PCDATA)>
+
+<!ELEMENT adreca (carrer, codipostal, ciutat)>
+<!ELEMENT carrer (#PCDATA)>
+<!ELEMENT codipostal (#PCDATA)>
+<!ELEMENT ciutat (#PCDATA)>
+
+<!ELEMENT email (#PCDATA)>
+
+<!ELEMENT telefons (telefon+)>
+<!ELEMENT telefon (#PCDATA)>
+
+<!ELEMENT vacunes (vacuna+)>
+<!ELEMENT vacuna (nom, dataadministracio, dataproperaadministracio)>
+<!ELEMENT dataadministracio (#PCDATA)>
+<!ELEMENT dataproperaadministracio (#PCDATA)>
+
+<!ELEMENT visites (visita+)>
+<!ELEMENT visita (data, motiuconsulta, diagnostic, tractament, alta)>
+<!ATTLIST visita id ID #REQUIRED>
+
+<!ELEMENT data (#PCDATA)>
+<!ELEMENT motiuconsulta (#PCDATA)>
+<!ELEMENT diagnostic (#PCDATA)>
+<!ELEMENT tractament (#PCDATA)>
+<!ELEMENT alta (#PCDATA)>
